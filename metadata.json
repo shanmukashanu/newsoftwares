@@ -1,0 +1,8 @@
+{
+  "name": "Sri Naveen Electronics & Services",
+  "description": "Sales and repair services for new, refurbished, and second-hand laptops, printers, CCTV & solar cameras, computer accessories, hardware, and software in Hindupuram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
